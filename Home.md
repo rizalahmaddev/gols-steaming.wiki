@@ -1,3 +1,3 @@
 Welcome to the gols-steaming wiki!<br>
-* - environment
-* - pc space
+- environment
+- pc space
